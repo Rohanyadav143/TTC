@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Tic-Tac-Toe</title>
+  </head>
+  <body class="bg-gray-900">
+    <div
+      class="h-10 font-bold text-3xl text-white flex items-center justify-center mb-5 mt-5"
+    >
+      <h1>Tic-Tac-Toe</h1>
+    </div>
+    <div class="flex justify-center items-center gap-50">
+      <p class="text-white text-3xl font-bold play1">
+        Player1:
+      </p>
+      <div class="flex flex-wrap justify-center">
+        <div
+          class="bg-gray-600 flex flex-wrap w-105 h-110 items-center justify-center gap-5 rounded-lg p-2"
+        >
+          <div
+            class="bg-blue-300 h-30 w-30 rounded-lg cursor-pointer flex justify-center items-center text-5xl font-bold box"
+            data-value="0"
+          ></div>
+          <div
+            class="bg-blue-300 h-30 w-30 rounded-lg cursor-pointer flex justify-center items-center text-5xl font-bold box"
+            data-value="1"
+          ></div>
+          <div
+            class="bg-blue-300 h-30 w-30 rounded-lg cursor-pointer flex justify-center items-center text-5xl font-bold box"
+            data-value="2"
+          ></div>
+          <div
+            class="bg-blue-300 h-30 w-30 rounded-lg cursor-pointer flex justify-center items-center text-5xl font-bold box"
+            data-value="3"
+          ></div>
+          <div
+            class="bg-blue-300 h-30 w-30 rounded-lg cursor-pointer flex justify-center items-center text-5xl font-bold box"
+            data-value="4"
+          ></div>
+          <div
+            class="bg-blue-300 h-30 w-30 rounded-lg cursor-pointer flex justify-center items-center text-5xl font-bold box"
+            data-value="5"
+          ></div>
+          <div
+            class="bg-blue-300 h-30 w-30 rounded-lg cursor-pointer flex justify-center items-center text-5xl font-bold box"
+            data-value="6"
+          ></div>
+          <div
+            class="bg-blue-300 h-30 w-30 rounded-lg cursor-pointer flex justify-center items-center text-5xl font-bold box"
+            data-value="7"
+          ></div>
+          <div
+            class="bg-blue-300 h-30 w-30 rounded-lg cursor-pointer flex justify-center items-center text-5xl font-bold box"
+            data-value="8"
+          ></div>
+        </div>
+      </div>
+      <p class="text-white text-3xl font-bold play2">
+        Player2:
+      </p>
+    </div>
+    <div>
+      <p
+        class="flex justify-center text-red-300 text-xl font-bold mt-6 mb-6 message"
+      >
+        Let's Play the amazing game!
+      </p>
+    </div>
+    <div class="flex gap-5 justify-center mt-5">
+      <button
+        class="bg-yellow-300 font-bold p-2 rounded-md cursor-pointer"
+        id="resetBtn"
+        onclick="resetGame()"
+      ></button>
+      <button
+        class="bg-yellow-300 font-bold p-2 rounded-md cursor-pointer"
+        id="resetBtn"
+        onclick="resetPlayer()"
+      >Reset Player</button>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
